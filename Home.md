@@ -9,6 +9,7 @@ Welcome to the NET-330 wiki!
 
 ## Week 3 -
 **DHCP**
+
 A DHCP client/server interaction:
 D - Discover,
 O - Offer,
