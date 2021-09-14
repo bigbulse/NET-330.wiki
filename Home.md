@@ -23,3 +23,5 @@ DHCP Offer pakcet:
 (2) The Default Gateway (Router)
 (3) The Lease Time
 (4) The DNS server address or Windows Internet Name Service (WINS) server address, i.e., the Network Based Input/Output System (NetBIOS) Name Service, and the NetBIOS Node Type
+
+* [DHCP Lab](https://github.com/bigbulse/NET-330/wiki/Lab-3-3-DHCP-Server-Packet-Tracer)
