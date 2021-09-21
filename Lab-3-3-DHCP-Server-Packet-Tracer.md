@@ -15,7 +15,7 @@
 
 ## Assigning ip helper addresses
 * Setting up DHCP broadcast across VLANS
-  * Begin by opening the cli on switch that the server is connected to
+  * Begin by opening the cli on the main router
   * `config terminal`
   * `(config) interface vlan x`
   * `(config-if) ip helper-address x` where x is the IP of the DHCP server
