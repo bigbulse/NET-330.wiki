@@ -27,4 +27,4 @@ DHCP Offer pakcet:
 * [DHCP Lab](https://github.com/bigbulse/NET-330/wiki/Lab-3-3-DHCP-Server-Packet-Tracer)
 
 # Week 4 - 9/21/2021
-* [Lab Notes](https://github.com/bigbulse/NET-330/wiki/Lab4-1)
+* [Lab Notes](https://github.com/bigbulse/NET-330/wiki/Lab-4-1:--Small-Enterprise-Class)
