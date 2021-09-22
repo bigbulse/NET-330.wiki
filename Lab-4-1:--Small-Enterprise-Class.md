@@ -8,3 +8,4 @@
 ```
 
 * Make sure that the ip-helper address is the IP of the DHCP server
+* Simulation mode is a fantastic trouble shooter
