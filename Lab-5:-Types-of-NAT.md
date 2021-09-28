@@ -26,3 +26,8 @@ R1(config-if)#exit
 
 R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
 ```
+
+### PAT 
+`R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0`
+
+`R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255` Note: the netmask here is a wild card for a /8 
