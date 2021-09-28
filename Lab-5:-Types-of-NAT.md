@@ -1,4 +1,4 @@
-### R1 Configuration
+### Router Interface Configuration
 ```
 Router>enable
 Router#configure terminal
@@ -14,25 +14,6 @@ R1(config-if)#exit
 ```
 Routing
 `R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1`
-
-### R0 Configuration
-```
-Router>enable
-Router#configure terminal
-Router(config)#hostname R0
-R0(config)#interface fastethernet 0/0
-R0(config-if)#ip address 30.0.0.1 255.0.0.0
-R0(config-if)#no shutdown
-R0(config-if)#exit
-R0(config)#interface serial 0/0/0
-R0(config-if)#ip address 20.0.0.1 255.0.0.0
-R0(config-if)#clock rate 64000
-R0(config-if)#bandwidth 64
-R0(config-if)#no shutdown
-R0(config-if)#exit
-
-R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2
-```
 
 ### Definign Inside and Outside NAT
 ```
