@@ -20,7 +20,7 @@ Routing
 R1(config)#interface fastEthernet 0/0
 R1(config-if)#ip nat inside
 R1(config-if)#exit
-R1(config)#interface serial 0/0/0
+R1(config)#interface fastEthernet 0/1
 R1(config-if)#ip nat outside
 R1(config-if)#exit
 ```
