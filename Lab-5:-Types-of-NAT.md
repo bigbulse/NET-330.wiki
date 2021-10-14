@@ -28,6 +28,7 @@ R1(config-if)#exit
 
 ## Configure Static NAT
 This is to allow a website hosted on a private IP (10.0.0.2) to be accessible from the public (50.0.0.1)
+
 `R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
 
 
