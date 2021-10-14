@@ -33,6 +33,10 @@ This is to allow a website hosted on a private IP (10.0.0.2) to be accessible fr
 
 
 ## PAT 
+First we need to establish a public IP address pool (named test) for the clients on the inside network to use 
+
 `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0` this creates 1 IP in the pool (30.0.0.120)
+
+Now define which private IPs can access the address pool
 
 `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255` Note: the netmask here is a wild card for a /8 
