@@ -1,4 +1,4 @@
-### Example Router Interface Configuration
+### Example Router Interface Configuration for setup
 ```
 Router>enable
 Router#configure terminal
