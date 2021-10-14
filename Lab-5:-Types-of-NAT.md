@@ -15,7 +15,7 @@ R1(config-if)#exit
 Routing
 `R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1`
 
-### Defining Inside and Outside NAT
+## Defining Inside and Outside NAT
 NAT needs to be established on the border router to allow traffic inside-outside and outside-inside
 ```
 R1(config)#interface fastEthernet 0/0
@@ -26,12 +26,12 @@ R1(config-if)#ip nat outside
 R1(config-if)#exit
 ```
 
-### Configure Static NAT
+## Configure Static NAT
 This is to allow a website hosted on a private IP (10.0.0.2) to be accessible from the public (50.0.0.1)
 `R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
 
 
-### PAT 
+## PAT 
 `R1(config)#ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0` this creates 1 IP in the pool (30.0.0.120)
 
 `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255` Note: the netmask here is a wild card for a /8 
