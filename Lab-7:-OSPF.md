@@ -10,3 +10,4 @@
   * area has to be the same across these routers for routers to talk to each other
   * Use `no router ospf 1` to reset at any time
 * Check with `show ip route`
+* Tip: make sure all gateways and addresses are correct before starting ospf. If there are an discrpecines, OSPF will not work and will have to be reset after any changes made
