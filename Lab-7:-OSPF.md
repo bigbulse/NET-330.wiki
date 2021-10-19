@@ -1,0 +1,7 @@
+## OSPF
+### Enabling OSPF
+* Create OSPF instance 
+  * `(config)# router ospf instance_number` *Note, put `instance_number` as a number, like 1
+* Advertise on Area 0 on all the directly connect networks: 
+  * `(config-router)# network network_address wildcard_mask area 0`
+  * Repeat this for every address on each router
