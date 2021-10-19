@@ -9,3 +9,4 @@
   * Repeat this for every address directly connected to this router, on each router respectively 
   * area has to be the same across these routers for routers to talk to each other
   * Use `no router ospf 1` to reset at any time
+* Check with `show ip route`
