@@ -23,3 +23,4 @@ Router(config)#router ospf 1
 Router(config-router)#area 0 authentication message-digest
 Router(config-router)#exit
 ```
+* Repeat for each interface on each router
