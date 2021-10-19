@@ -24,3 +24,4 @@ Router(config-router)#area 0 authentication message-digest
 Router(config-router)#exit
 ```
 * Repeat for each interface on each router
+* Use `no ip ospf ospf message-digest-key 1` to clear the key if you mistyped it
