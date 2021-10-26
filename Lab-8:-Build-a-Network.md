@@ -13,3 +13,4 @@ hidely ho neighborino
 
 ## Advertise Networks within that AS
 * `(config-router)#network interface_network mask network_mask`
+* Note: Repeat this all interface networks
