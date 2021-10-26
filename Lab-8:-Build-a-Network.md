@@ -5,7 +5,7 @@
 
 ## BGP routing 
 * `(config)#router bgp as_number`
-* `(config-router)#redistribute ospf 1`
+* `(config-router)#redistribute ospf 1` (note, you would only use this command on your company network [the one using ospf])
 * `(config-router)#neighbor neighbor_ip_address remote-as neighbor_as_number`
 * This should give you a little confirmation message from your neighbor
 
