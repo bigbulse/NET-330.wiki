@@ -12,5 +12,4 @@
 hidely ho neighborino
 
 ## Advertise Networks within that AS
-* `(config-router)#neighbor neighbor_ip_address remote-as neighbor_as_number`
 * `(config-router)#network interface_network mask network_mask`
