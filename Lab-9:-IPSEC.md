@@ -4,7 +4,7 @@ R1(config)#ip route 0.0.0.0 0.0.0.0 ip_Address
 ```
 ### Identify Traffic to Tunnel on R1
 ```
-R1(config)# access-list number permit ip src_net  src_mask_wildcard  dst_net  dst_mask_wildcard 
+R1(config)# access-list number_here permit ip src_net  src_mask_wildcard  dst_net  dst_mask_wildcard 
 ```
 * Note: Source is the private IP of the source network and the dst ip is the network of the dst 
 * If you make a mistake, use: `no access-list access-list-number`
