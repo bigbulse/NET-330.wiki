@@ -10,6 +10,7 @@ R1(config)# access-list number_here permit ip src_net  src_mask_wildcard  dst_ne
 * If you make a mistake, use: `no access-list access-list-number`
 
 ### IKE Phase 1 ISAKMP
+* The purpose of the first phase is to set up secure key exchange
 ```
 R1(config)# crypto isakmp policy 10
 R1(config-isakmp)# encryption aes 256
