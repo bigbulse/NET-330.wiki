@@ -42,3 +42,8 @@
 (config-std-nacl)# int interface_port
 (config-if)#ip access-group name_here in
 ```
+
+## Delete ACL
+```
+no ip access-list standard/extended name_here
+```
