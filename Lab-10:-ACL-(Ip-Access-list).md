@@ -28,18 +28,19 @@
 
 ### Deny
 ```
-(config-std-nacl)#deny protocol source_ip  wildcard_mask dst_ip wildcard_mask
+(config-ext-nacl)#deny protocol host source_ip host dst_ip eq port
+(config-ext-nacl)#deny protocol source_ip  wildcard_mask dst_ip wildcard_mask 
 ```
 * protocl can be: TCP, UDP, ICMP, or IP for all
 
 ### Permit
 ```
-(config-std-nacl)#permit ip any any
+(config-ext-nacl)#permit ip any any
 ```
 
 ### Apply ACL
 ```
-(config-std-nacl)# int interface_port
+(config-ext-nacl)# int interface_port
 (config-if)#ip access-group name_here in
 ```
 
