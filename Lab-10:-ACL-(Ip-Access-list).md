@@ -28,8 +28,9 @@
 
 ### Deny
 ```
-(config-std-nacl)#deny tcp host_net  wildcard_mask dst_ip wildcard_mask
+(config-std-nacl)#deny protocol source_ip  wildcard_mask dst_ip wildcard_mask
 ```
+* protocl can be: TCP, UDP, ICMP, or IP for all
 
 ### Permit
 ```
