@@ -8,7 +8,7 @@
 (config-std-nacl)#deny net_Address wildcard_mask
 ```
 
-###Permit
+### Permit
 ```
 (config-std-nacl)#permit any
 ```
