@@ -41,7 +41,7 @@
 ### Apply ACL
 ```
 (config-ext-nacl)# int interface_port
-(config-if)#ip access-group name_here in
+(config-if)#ip access-group name_here in/out
 ```
 
 ## Delete ACL
