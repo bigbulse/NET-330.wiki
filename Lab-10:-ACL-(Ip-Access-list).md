@@ -13,6 +13,7 @@
 ```
 (config-std-nacl)#permit any
 ```
+* any means any host; any connection
 
 ### Apply ACL
 ```
@@ -37,6 +38,7 @@
 ```
 (config-ext-nacl)#permit ip any any
 ```
+* any means any host; any connection
 
 ### Apply ACL
 ```
@@ -44,6 +46,7 @@
 (config-if)#ip access-group name_here in/out
 ```
 
+# Troubleshooting
 ## Delete ACL
 ```
 no ip access-list standard/extended name_here
