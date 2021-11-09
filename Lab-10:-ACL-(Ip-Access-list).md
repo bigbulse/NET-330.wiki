@@ -17,7 +17,7 @@
 ### Apply ACL
 ```
 (config-std-nacl)# int interface_port
-(config-if)#ip group name_here in
+(config-if)#ip access-group name_here in
 ```
 
 ## Extended ACL
