@@ -1,3 +1,4 @@
+# Configuring
 ## Standard ACL
 ### Create ACL 
 ```
@@ -51,3 +52,4 @@
 ```
 no ip access-list standard/extended name_here
 ```
+* If you delete an access-list, you also need to remove access-groups from the interfaces if you assigned them
