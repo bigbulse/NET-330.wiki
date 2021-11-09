@@ -33,7 +33,7 @@
 
 ### Permit
 ```
-(config-std-nacl)##permit ip any any
+(config-std-nacl)#permit ip any any
 ```
 
 ### Apply ACL
