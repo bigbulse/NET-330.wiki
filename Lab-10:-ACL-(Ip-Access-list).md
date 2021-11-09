@@ -31,7 +31,7 @@
 (config-ext-nacl)#deny protocol host source_ip host dst_ip eq port
 (config-ext-nacl)#deny protocol source_ip  wildcard_mask dst_ip wildcard_mask 
 ```
-* protocl can be: TCP, UDP, ICMP, or IP for all
+* protocl can be: TCP, UDP, or IP for all
 
 ### Permit
 ```
