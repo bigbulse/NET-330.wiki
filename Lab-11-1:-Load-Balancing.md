@@ -1,3 +1,4 @@
+## Load Balancing
 ### Server 1
 Bridged
 ```
@@ -37,3 +38,19 @@ server server2 ip_of_server2:80
 ### Load Balance test
 * Navigate to the HAProxy IP and refresh the page
 * Should swap between the two server pages
+
+## Logging
+* vi /etc/rsyslog.conf  
+* navigate to `Provide UDP syslog reception` and uncomment/add the following
+```
+$ModLoad Imdup
+$UDPServerRun 514
+$AllowSender UDP 514
+```
+* Navigate to `RULES` and uncomment/add the following
+```
+*.info;mail.none;authpriv.none;corn.none,loca2.none /var/log/messages
+local2.*                                            /var/log/haproxy.log
+```
+* Save and restart rsyslog and haproxy
+* Check with `tail -f /var/log/haproxy.log`
