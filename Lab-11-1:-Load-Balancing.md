@@ -54,3 +54,18 @@ local2.*                                            /var/log/haproxy.log
 ```
 * Save and restart rsyslog and haproxy
 * Check with `tail -f /var/log/haproxy.log`
+
+## Health Checks
+* vi /etc/haproxy/haproxy.cfg
+* add `check` to the send of each server line
+```
+server server1 ip_of_server1:80 check
+server server2 ip_of_server2:80 check
+```
+* test
+  * `tail -f /var/log/haproxy.log`
+  * shutdown server2
+  * wait for downlog to appear
+  * refresh load balancer webpage
+  * turn server2 back on, dhclient, restart httpd
+  * should see server2 UP log
