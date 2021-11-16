@@ -69,3 +69,22 @@ server server2 ip_of_server2:80 check
   * refresh load balancer webpage
   * turn server2 back on, dhclient, restart httpd
   * should see server2 UP log
+
+## Additional HAProxy Configurations
+* Change httpd.conf on server1 and server2 to listen on port 8008
+  * reminder: update the firewall and restart httpd
+* Update the HAproxy cfg to reflect the 8008 port change
+  * restart HAProxy
+* Test by navigating to server_url:8008 and refreshing front end in browser
+* Update the HTTP Checks to look for specific UR
+*  `vi /etc/haproxy/haproxy.cfg`
+```
+option httpchk HEAD /index.html HTTP/1.1\r\nHost:Nazgul-Security.com
+```
+* Restart HAproxy
+* Test
+  * `tail -f /var/log/haproxy.log`
+  * rename index.html on server1
+  * logs should show a layer 7 error
+  * rename back to index.html
+  * layer 7 ok log
