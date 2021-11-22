@@ -15,6 +15,15 @@
 
 ### eui shortcut
 * auto-config but for the router
-* `(config-if)# ipv6 address x.x.x.x::/64 eui-64`  where x's are the VTEL prefix
-* check with `# show ipv6 interface brief`
+* on the ISP router
+  * `(config)# ipv6 unicast-routing`
+  * `(config-if)# ipv6 address x.x.x.x::/64 eui-64`  where x's are the VTEL prefix
+  * check with `# show ipv6 interface brief`
+* on connected routers
+  * `(config-if)# ipv6 address autoconfig`
 
+### IPv6 RIP
+* For the purpose of making the Routes Broadcast
+* From interface config run this command where x can be any number (ex: 1)
+  * `(config-if)# ipv6 rip processx enable`
+  * check with `# show ipv6 route`
