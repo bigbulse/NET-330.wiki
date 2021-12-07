@@ -40,3 +40,5 @@ First we need to establish a public IP address pool (named test) for the clients
 Now define which private IPs can access the address pool
 
 `R1(config)#access-list 1 permit 192.168.0.0 0.0.0.255` Note: the netmask here is a wild card for a /8 
+
+`ip nat inside source list 1 pool test overload`
